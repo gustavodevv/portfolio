@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Luiz Gustavo Santos Serrano — Analista de Sistemas Jr. focado em dados, automação, banco de dados, governança de TI e IA Generativa." />
+  <meta name="author" content="Luiz Gustavo Santos Serrano" />
+  <meta name="theme-color" content="#070A13" />
+  <meta property="og:title" content="Luiz Gustavo Serrano | Portfólio" />
+  <meta property="og:description" content="Projetos em Python, PostgreSQL, Apache Airflow, Docker, FastAPI, CMDB e automação de dados." />
+  <meta property="og:type" content="website" />
+  <title>Luiz Gustavo Serrano | Portfólio</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <canvas id="constellation" aria-hidden="true"></canvas>
+  <div class="aurora aurora-one"></div>
+  <div class="aurora aurora-two"></div>
+  <div class="aurora aurora-three"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Voltar para o início">
+      <span class="brand-mark">G</span>
+      <span>gustavo<span class="gradient-text">.devv</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#projects">Projetos</a>
+      <a href="#stack">Stack</a>
+      <a href="#journey">Jornada</a>
+      <a href="#contact">Contato</a>
+    </nav>
+
+    <a class="header-cta" href="https://github.com/gustavodevv" target="_blank" rel="noreferrer">GitHub</a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Analista de Sistemas Jr. • Sistemas & Dados</p>
+          <h1>Transformo dados, processos e ideias em soluções internas que funcionam.</h1>
+          <p class="hero-description">
+            Sou Luiz Gustavo Santos Serrano, focado em automação, banco de dados, pipelines, governança de TI e aplicações úteis para o dia a dia. Trabalho com uma mentalidade simples: organizar, automatizar, documentar e evoluir.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Ver projetos</a>
+            <a class="button secondary" href="mailto:luiz.gsserrano@gmail.com">Falar comigo</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Resumo profissional">
+            <div>
+              <strong>3</strong>
+              <span>Projetos em destaque</span>
+            </div>
+            <div>
+              <strong>SQL</strong>
+              <span>PostgreSQL & MySQL</span>
+            </div>
+            <div>
+              <strong>Ops</strong>
+              <span>Docker, Linux & Airflow</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Cartão de perfil">
+          <div class="profile-glow"></div>
+          <div class="photo-wrap">
+            <!-- Para trocar a foto: coloque sua imagem em assets/profile.jpg. O fallback será o SVG abaixo. -->
+            <img src="./assets/profile.jpg" onerror="this.onerror=null;this.src='./assets/profile-placeholder.svg';" alt="Foto de Luiz Gustavo Santos Serrano" />
+          </div>
+
+          <div class="profile-info">
+            <span class="availability">Disponível para evoluir projetos reais</span>
+            <h2>Luiz Gustavo</h2>
+            <p>Sistemas • Dados • Automação</p>
+          </div>
+
+          <div class="orbit orbit-one">Python</div>
+          <div class="orbit orbit-two">PostgreSQL</div>
+          <div class="orbit orbit-three">Airflow</div>
+          <div class="orbit orbit-four">Docker</div>
+        </aside>
+      </div>
+
+      <div class="terminal-card reveal" aria-label="Terminal decorativo">
+        <div class="terminal-top">
+          <span></span><span></span><span></span>
+          <p>portfolio.sh</p>
+        </div>
+        <pre><code><span class="prompt">gustavodevv@github</span>:~$ docker compose up --build
+<span class="success">✓</span> carregando dados, automações e sistemas internos
+<span class="success">✓</span> publicando projetos com documentação clara
+<span class="success">✓</span> construindo portfólio orientado a entrega</code></pre>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Sobre mim</p>
+        <h2>Perfil técnico com visão de operação.</h2>
+        <p>
+          Atuo conectando banco de dados, automação, governança e documentação para melhorar processos internos e dar mais rastreabilidade às entregas.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="icon">🧠</div>
+          <h3>Automação inteligente</h3>
+          <p>Criação de rotinas, scripts, DAGs e soluções com IA Generativa/LLMs para reduzir trabalho manual e organizar conhecimento.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="icon">🗄️</div>
+          <h3>Dados e bancos</h3>
+          <p>Modelagem, consultas SQL, tabelas, massas de teste, PostgreSQL, MySQL e processos de carga/tratamento de dados.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="icon">🛡️</div>
+          <h3>Governança de TI</h3>
+          <p>CMDB, inventário de ativos, onboarding, documentação técnica, testes funcionais e páginas internas em SharePoint/Intranet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Projetos no GitHub</p>
+        <h2>Três projetos com cara de ambiente real.</h2>
+        <p>
+          Projetos criados para demonstrar domínio em dados, automação, banco de dados, Docker, documentação e organização de sistemas.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal tilt-card featured-project">
+          <div class="project-topline">
+            <span class="project-index">01</span>
+            <span class="project-status">Python • PostgreSQL</span>
+          </div>
+          <h3>CSV para Postgres</h3>
+          <p>
+            Importador automático de arquivos CSV para PostgreSQL. Lê múltiplos CSVs, normaliza nomes de colunas, cria tabelas e carrega os dados com foco em praticidade e velocidade.
+          </p>
+          <div class="project-preview code-preview">
+            <span>dados/*.csv</span>
+            <strong>→</strong>
+            <span>schema.tabela</span>
+            <strong>→</strong>
+            <span>PostgreSQL</span>
+          </div>
+          <div class="tags">
+            <span>Python</span><span>PostgreSQL</span><span>SQL</span><span>CSV</span><span>Automação</span>
+          </div>
+          <a class="project-link" href="https://github.com/gustavodevv/csv-para-postgres" target="_blank" rel="noreferrer">Ver repositório →</a>
+        </article>
+
+        <article class="project-card reveal tilt-card">
+          <div class="project-topline">
+            <span class="project-index">02</span>
+            <span class="project-status">FastAPI • Docker</span>
+          </div>
+          <h3>CMDB Inventory System</h3>
+          <p>
+            Sistema de inventário de TI/CMDB para controlar ativos, colaboradores, licenças e movimentações. Um projeto voltado para governança, rastreabilidade e operação de TI.
+          </p>
+          <div class="project-preview dashboard-preview">
+            <div><strong>128</strong><small>ativos</small></div>
+            <div><strong>42</strong><small>usuários</small></div>
+            <div><strong>8</strong><small>licenças</small></div>
+          </div>
+          <div class="tags">
+            <span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>CMDB</span><span>TI</span>
+          </div>
+          <a class="project-link" href="https://github.com/gustavodevv/cmdb-inventory-system" target="_blank" rel="noreferrer">Ver repositório →</a>
+        </article>
+
+        <article class="project-card reveal tilt-card">
+          <div class="project-topline">
+            <span class="project-index">03</span>
+            <span class="project-status">Airflow • ETL</span>
+          </div>
+          <h3>Airflow PostgreSQL Data Pipeline</h3>
+          <p>
+            Pipeline de dados com Apache Airflow e PostgreSQL. Simula uma rotina de ETL: leitura de CSVs, validação, carga em tabelas brutas e geração de base analítica.
+          </p>
+          <div class="project-preview pipeline-preview">
+            <span>extract</span><i></i><span>validate</span><i></i><span>load</span><i></i><span>analytics</span>
+          </div>
+          <div class="tags">
+            <span>Airflow</span><span>PostgreSQL</span><span>Docker</span><span>ETL</span><span>Data</span>
+          </div>
+          <a class="project-link" href="https://github.com/gustavodevv/airflow-postgres-data-pipeline" target="_blank" rel="noreferrer">Ver repositório →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stack" id="stack">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Stack</p>
+        <h2>Tecnologias que uso para entregar.</h2>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card reveal">
+          <h3>Dados & Banco</h3>
+          <div class="stack-list">
+            <span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Power BI</span><span>Power Query</span><span>Modelagem</span>
+          </div>
+        </article>
+        <article class="stack-card reveal">
+          <h3>Automação & DevOps</h3>
+          <div class="stack-list">
+            <span>Python</span><span>Apache Airflow</span><span>Docker</span><span>Linux</span><span>Git/GitHub</span><span>DAGs</span>
+          </div>
+        </article>
+        <article class="stack-card reveal">
+          <h3>Sistemas & Web</h3>
+          <div class="stack-list">
+            <span>FastAPI</span><span>Java</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>APIs</span>
+          </div>
+        </article>
+        <article class="stack-card reveal">
+          <h3>Governança & Operação</h3>
+          <div class="stack-list">
+            <span>CMDB</span><span>Inventário</span><span>SharePoint</span><span>Documentação</span><span>Testes</span><span>User Stories</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey" id="journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Jornada</p>
+        <h2>Construindo base técnica com prática real.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">Atual</p>
+          <h3>Analista de Sistemas Jr.</h3>
+          <p>Atuação com sistemas, dados, automação, Airflow, PostgreSQL, MySQL, Docker, Linux, CMDB, testes e documentação técnica.</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">2025 — 2027</p>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p>Formação em andamento pela Universidade Cruzeiro do Sul, com foco em desenvolvimento, banco de dados e fundamentos de sistemas.</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">Certificações</p>
+          <h3>Oracle, Cisco, AWS, ENAP e Alura</h3>
+          <p>Estudos em banco de dados, PL/SQL, Java, cibersegurança, hardware, cloud foundations, IA e Python para Data Science.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow"><span></span> Contato</p>
+          <h2>Vamos construir algo útil?</h2>
+          <p>
+            Estou sempre evoluindo meus projetos e buscando desafios que conectem dados, sistemas e automação com problemas reais.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:luiz.gsserrano@gmail.com">Enviar e-mail</a>
+          <button class="button secondary" id="copyEmail" type="button" data-email="luiz.gsserrano@gmail.com">Copiar e-mail</button>
+          <a class="button ghost" href="https://github.com/gustavodevv" target="_blank" rel="noreferrer">GitHub</a>
+          <!-- Troque o link abaixo pelo seu LinkedIn real -->
+          <a class="button ghost" href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Luiz Gustavo Santos Serrano. Feito para GitHub Pages.</p>
+    <a href="#top">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
